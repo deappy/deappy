@@ -34,10 +34,6 @@ A structured 6-month plan (Dec 2026 – Jun 2027), logged daily in **[de-journey
 
 **Flagship project: OpsSense-lite**, an incident-triage tool for batch ETL platforms that I containerize, deploy to AWS, automate with Terraform and CI/CD, and run on Kubernetes with monitoring, month by month.
 
-### Earlier Project (parked)
-
-**🌾 Mandi Price Pulse**: a daily ELT pipeline for Indian wholesale commodity prices joined with district rainfall (`Python` · `Airflow` · `MinIO` · `PostgreSQL` · `dbt` · `Metabase` · `Docker Compose`)
-
 ### Tech Stack
 
 **Using at work / hands-on**
